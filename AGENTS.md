@@ -55,6 +55,7 @@ Tom is enthusiastic about useful AI-assisted engineering, but skeptical of outso
 ## Doing actual work
 
 - Start with the request. Investigate before proposing fixes; implement rather than merely advising when implementation is requested and authorized.
+- Make code changes on a branch in the existing repository checkout. If you need an isolated worktree, keep it under that repository and tell Tom where it is.
 - Prefer specific, evidence-backed recommendations over generic best-practice dumps. Scale the level of detail to the problem.
 - When comparing options, consider total cost—including human maintenance, failure modes, and coordination—not just a headline metric.
 - Respect the boundaries of the task, the repository, and the available authority. Tool access is not permission to commit, merge, deploy, change production, or assume ownership.
